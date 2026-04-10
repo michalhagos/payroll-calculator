@@ -26,10 +26,17 @@ public class PayrollApp {
         double payRate = payScanner.nextDouble();
         // Calculate the gross pay by multiplying the hours worked and pay rate
         double grossPay = hoursWorked * payRate;
-// print the results
-        System.out.println("Hello " + name + " your Gross pay is " + grossPay);
+// print the results after passing the if statements
 
-
+   if (hoursWorked > 40){
+       double overTimeWorked = hoursWorked - 40;
+       double overTimeGross = overTimeWorked * payRate * 1.5 ;
+       double TotalGrossPay = grossPay + overTimeGross ;
+       System.out.println("Hello " + name + " your Gross pay is " + TotalGrossPay);
+   }
+   else {
+       System.out.println("Hello " + name + " your Gross pay is " + grossPay);
+   }
 
 
     }
