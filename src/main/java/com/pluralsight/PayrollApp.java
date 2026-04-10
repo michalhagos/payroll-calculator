@@ -27,7 +27,7 @@ public class PayrollApp {
         // Calculate the gross pay by multiplying the hours worked and pay rate
         double grossPay = hoursWorked * payRate;
 // print the results after passing the if statements
-
+// if the hours worked is greater than 40 the conditions under if statement will happen else the gross pay is same
    if (hoursWorked > 40){
        double overTimeWorked = hoursWorked - 40;
        double overTimeGross = overTimeWorked * payRate * 1.5 ;
